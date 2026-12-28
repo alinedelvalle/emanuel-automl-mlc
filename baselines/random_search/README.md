@@ -88,6 +88,13 @@ Alternatively, you can use the provided [`flags.sh`](flags.sh) script, which pre
 chmod +x rflags.sh
 ./flags.sh
 ```
+To reproduce the exact resource constraints used in our experiments (e.g., 32 GB RAM and 10 dedicated CPU cores on a Linux host with `systemd`), you can wrap the execution command:
+
+```bash
+systemd-run --user --scope -p MemoryMax=32G taskset -c 0-9 ./flags.sh
+```
+
+*(Adjust the core range `0-9` according to your machine's available CPUs.)*
 
 ### Main Arguments
 
@@ -106,16 +113,6 @@ chmod +x rflags.sh
 | `--limit_mlc_time` | Time limit (in seconds) per pipeline evaluation. | `15` |
 | `--n_samples` | Maximum number of random samples per fold. | `10` |
 | `--total_time_limit` | Total time budget (in seconds) divided across folds. | `120` |
-
-### Optional Hardware Limits (Linux)
-
-To reproduce the exact resource constraints used in our experiments (e.g., 32 GB RAM and 10 dedicated CPU cores on a Linux host with `systemd`), you can wrap the execution command:
-
-```bash
-systemd-run --user --scope -p MemoryMax=32G taskset -c 0-9 ./flags.sh
-```
-
-*(Adjust the core range `0-9` according to your machine's available CPUs.)*
 
 ## Outputs
 
