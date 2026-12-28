@@ -1,6 +1,6 @@
 # Random Search Baseline
 
-This directory contains the **Random Search** baseline implementation for multi-label classification using MEKA/WEKA. It randomly samples pipelines from the same search space used by **EMANUEL** and computes the Pareto front balancing predictive performance (Macro F1-score) and model size.
+This directory contains the **Random Search** baseline implementation for multi-label classification using MEKA/WEKA. It randomly samples pipelines from the same search space used by **EMANUEL** and computes the Pareto front balancing predictive performance (Macro F-score) and model size.
 
 ---
 
@@ -11,14 +11,14 @@ random_search/
 ├── configuration/         # Search space and classifier hyperparameter definitions
 ├── multiobjective/        # Sampling, decoding, evaluation, and Pareto front logic
 ├── utils/                 # Plotting, metrics logging, and MEKA evaluation helpers
+├── scripts/flags.sh       # Example execution script (portable & reproducible flags)
 ├── main.py                # Main entry point
-├── run_example.sh         # Example execution script (portable & reproducible flags)
 ├── requirements.txt       # Pip dependencies (includes filelock and psutil)
 ├── environment.yml        # Conda environment specification (Python 3.9 + OpenJDK 11)
 └── README.md
 ```
 
-> **Note:** Output directories (`results/`, `log/`, `cache/`) and Python bytecode (`__pycache__/`) are created automatically at runtime when needed and excluded from version control.
+> **Note:** Output directories (`results/`, `cache/`) and Python bytecode (`__pycache__/`) are created automatically at runtime when needed and excluded from version control.
 
 ---
 
@@ -66,8 +66,8 @@ Each extracted dataset follows the standardized layout with separate `search/` (
 From inside `baselines/random_search/`, run the provided example script:
 
 ```bash
-chmod +x run_example.sh
-./run_example.sh
+chmod +x flags.sh
+./flags.sh
 ```
 
 The script automatically limits internal threading (`OMP_NUM_THREADS=1`, `OPENBLAS_NUM_THREADS=1`, `MKL_NUM_THREADS=1`, `NUMEXPR_NUM_THREADS=1`, `JAVA_TOOL_OPTIONS="-XX:ActiveProcessorCount=1"`, `PYTHONHASHSEED=0`) for reproducibility and relies on relative paths detected by `main.py`.
