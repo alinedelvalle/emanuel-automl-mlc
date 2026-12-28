@@ -112,8 +112,17 @@ python main.py \
 You can also run the provided example script:
 
 ```bash
-bash run_example.sh
+bash flags.sh
 ```
+
+To reproduce the exact resource constraints used in our experiments (e.g., 32 GB RAM and 10 dedicated CPU cores on a Linux host with `systemd`), you can wrap the execution command:
+
+```bash
+systemd-run --user --scope -p MemoryMax=32G taskset -c 0-9 bash flags.sh
+```
+
+*(Adjust the core range `0-9` according to your machine's available CPUs.)*
+
 
 ### Command-Line Arguments
 
