@@ -1,6 +1,6 @@
 # Multi-label Classification Experiments
 
-This repository contains the source code, partitioned datasets, and related projects developed for multi-label classification research (including **EMANUEL**, baselines such as **Random Search**, and supporting experiments).
+This repository contains the source code, partitioned datasets, and baseline methods developed for multi-label classification research (including **EMANUEL**, the proposed evolutionary multi-objective method, and experimental baselines inside `baselines/`).
 
 ---
 
@@ -9,9 +9,15 @@ This repository contains the source code, partitioned datasets, and related proj
 | Directory | Description | Documentation |
 | :--- | :--- | :--- |
 | [`datasets/`](./datasets) | Partitioned 3-fold datasets compressed as `.tar.gz` archives | See below |
-| [`emanuel/`](./emanuel) | **EMANUEL**: Evolutionary Multi-objective Multi-label Classification (NSGA-II + MEKA/WEKA) | [`emanuel/README.md`](./emanuel/README.md) |
-| [`random_search/`](./random_search) | **Random Search**: Baseline random search implementation for multi-label classification | [`random_search/README.md`](./random_search/README.md) |
-| `[other_projects]/` | Additional related projects / baselines *(update or remove as needed)* | `[other_projects]/README.md` |
+| [`emanuel/`](./emanuel) | **EMANUEL**: Proposed evolutionary multi-objective method (NSGA-II + MEKA/WEKA) | [`emanuel/README.md`](./emanuel/README.md) |
+| [`baselines/`](./baselines) | Baseline methods used for experimental comparison | See below |
+
+### Baselines
+
+| Subdirectory | Description | Documentation |
+| :--- | :--- | :--- |
+| [`baselines/random_search/`](./baselines/random_search) | **Random Search**: Baseline random search implementation for multi-label classification | [`baselines/random_search/README.md`](./baselines/random_search/README.md) |
+| `baselines/[other_baseline]/` | Additional baseline method *(update or remove as needed)* | `baselines/[other_baseline]/README.md` |
 
 ---
 
@@ -35,11 +41,18 @@ Each archive contains standardized `search/` (train/validation splits used durin
 
 ### Example Extraction
 
-To extract a dataset archive into a project folder (for example, `emanuel/datasets/`):
+To extract a dataset archive into **EMANUEL** (from the repository root):
 
 ```bash
 mkdir -p emanuel/datasets
 tar -xzf datasets/flags.tar.gz -C emanuel/datasets/
+```
+
+If extracting from inside a baseline directory (`baselines/<method>/`), reference the root archive using `../../datasets/<dataset_name>.tar.gz`:
+
+```bash
+mkdir -p datasets
+tar -xzf ../../datasets/flags.tar.gz -C datasets/
 ```
 
 ---
@@ -47,7 +60,7 @@ tar -xzf datasets/flags.tar.gz -C emanuel/datasets/
 ## Getting Started
 
 1. Extract the desired dataset archive(s) from [`datasets/`](./datasets) into the corresponding project's `datasets/` folder.
-2. Navigate to the desired project directory (e.g., `emanuel/` or `random_search/`).
+2. Navigate to the desired project directory (e.g., `emanuel/` or `baselines/random_search/`).
 3. Follow the environment setup and execution instructions in that project's individual `README.md`.
 
 ---
