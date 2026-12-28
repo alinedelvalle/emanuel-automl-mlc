@@ -112,7 +112,7 @@ chmod +x rflags.sh
 To reproduce the exact resource constraints used in our experiments (e.g., 32 GB RAM and 10 dedicated CPU cores on a Linux host with `systemd`), you can wrap the execution command:
 
 ```bash
-systemd-run --user --scope -p MemoryMax=32G taskset -c 0-9 ./run_example.sh
+systemd-run --user --scope -p MemoryMax=32G taskset -c 0-9 ./flags.sh
 ```
 
 *(Adjust the core range `0-9` according to your machine's available CPUs.)*
