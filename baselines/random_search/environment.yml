@@ -1,0 +1,19 @@
+name: random_search
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - openjdk=11
+  - pip
+  - pip:
+      - numpy==1.23.5
+      - pandas
+      - matplotlib
+      - scikit-multilearn
+      - scipy
+      - liac-arff
+      - pymoo
+      - pytictoc
+      - filelock
+      - psutil
