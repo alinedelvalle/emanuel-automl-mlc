@@ -93,10 +93,10 @@ Each run produces a CSV file inside `results_<method>/<dataset><run>.csv` with o
 
 ## Hardware Limits (Optional)
 
-Internal library threads are restricted by default (`OMP_NUM_THREADS=1`, `OPENBLAS_NUM_THREADS=1`, `MKL_NUM_THREADS=1`, `NUMEXPR_NUM_THREADS=1`, `JAVA_TOOL_OPTIONS="-XX:ActiveProcessorCount=1 -Xmx8g"`).
+Internal library threads are restricted by default (`OMP_NUM_THREADS=1`, `OPENBLAS_NUM_THREADS=1`, `MKL_NUM_THREADS=1`, `NUMEXPR_NUM_THREADS=1`, `JAVA_TOOL_OPTIONS="-XX:ActiveProcessorCount=1 -Xmx2560m"`).
 
 To enforce strict memory and CPU affinity limits on Linux:
 
 ```bash
-systemd-run --user --scope -p MemoryMax=32G taskset -c 0-4 bash scripts/cdn.sh
+systemd-run --user --scope -p MemoryMax=32G taskset -c 0-9 bash scripts/cdn.sh
 ```
