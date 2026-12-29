@@ -1,4 +1,4 @@
-# IBLR Baseline (`IBLR_ML`)
+# IBLR+ Baseline (`IBLR_ML`)
 
 Implementation of the **IBLR+** (Instance-Based Learning and Logistic Regression) baseline for multi-label classification using the [Mulan](http://mulan.sourceforge.net/) library (`IBLR_ML` with `k = 10` nearest neighbors and logistic regression enabled).
 
