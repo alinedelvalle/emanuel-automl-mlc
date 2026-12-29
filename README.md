@@ -20,6 +20,7 @@ This repository contains the source code, partitioned datasets, and baseline met
 | [`baselines/auto_meka/`](./baselines/auto_meka) | **Auto-MEKA**: Auto-MEKA (`AutoMEKA_StdGGP`) baseline for multi-label classification | [`baselines/auto_meka/README.md`](./baselines/auto_meka/README.md) |
 | [`baselines/baseline_iblr/`](./baselines/baseline_iblr) | **IBLR**: IBLR+ (`IBLR_ML`) baseline for multi-label classification | [`baselines/baseline_iblr/README.md`](./baselines/baseline_iblr/README.md) |
 | [`baselines/baselines_algorithms_mlc_python/`](./baselines/baselines_algorithms_mlc_python) | **CDN / ECC / RAkELo**: Python wrappers (MEKA 1.9.8 & `scikit-multilearn`) for multi-label classification | [`baselines/baselines_algorithms_mlc_python/README.md`](./baselines/baselines_algorithms_mlc_python/README.md) |
+| [`baselines/baselines_automl_tools/`](./baselines/baselines_automl_tools) | **AutoML Tools**: AutoGluon, AutoKeras, and Auto-Sklearn baselines for multi-label classification | [`baselines/baselines_automl_tools/README.md`](./baselines/baselines_automl_tools/README.md) |
 
 ---
 
