@@ -15,8 +15,8 @@ auto_meka/
 
 ## Requirements
 
-* **Java:** Java installed and accessible via `java` on your `PATH`
-* **OS:** Linux/macOS (Bash shell with `mktemp`, `cp`, `tee`)
+- **Java:** Java installed and accessible via `java` on your `PATH`
+- **OS:** Linux/macOS (Bash shell with `mktemp`, `cp`, `tee`)
 
 To verify your Java installation:
 
@@ -33,6 +33,8 @@ bash scripts/flags.sh
 ```
 
 By default, the script runs the `flags` dataset (`run=1`, `k_fold=3`) with a total time budget of **1440 minutes** (480 minutes per fold), **900 seconds** per model, and **10 CPU threads**, saving outputs to `results/<dataset><run>/`.
+
+> **Note:** Execution scripts for the other datasets follow this same template.
 
 ### Direct Execution
 
@@ -76,15 +78,15 @@ java -Djava.io.tmpdir="$fold_tmp" \
 
 ## Temporary Directory Isolation & Memory
 
-* **Parallel safety:** `scripts/run_example.sh` creates an isolated directory under `/tmp` using `mktemp -d` and copies `AutoMLC-master/` into it for each fold. This prevents file collisions when running jobs in parallel and avoids Mulan XML parser errors caused by special characters (such as `@`) in user paths. The directory is automatically removed on exit via `trap`.
-* **Memory limit:** Adjust `java_mem` at the top of `scripts/run_example.sh` according to your available RAM (e.g., `-Xmx8g`, `-Xmx4g`, or `-Xmx2560m` for 2.5 GB — Java does not accept decimal values like `-Xmx2.5g`). Because `JAVA_TOOL_OPTIONS` propagates this flag to Java subprocesses, keep `java_mem * n_cpus` within your machine's memory budget.
+- **Parallel safety:** `scripts/flags.sh` creates an isolated directory under `/tmp` using `mktemp -d` and copies `AutoMLC-master/` into it for each fold. This prevents file collisions when running jobs in parallel and avoids Mulan XML parser errors caused by special characters (such as `@`) in user paths. The directory is automatically removed on exit via `trap`.
+- **Memory limit:** Adjust `java_mem` at the top of `scripts/flags.sh` according to your available RAM (e.g., `-Xmx8g`, `-Xmx4g`, or `-Xmx2560m` for 2.5 GB — Java does not accept decimal values like `-Xmx2.5g`). Because `JAVA_TOOL_OPTIONS` propagates this flag to Java subprocesses, keep `java_mem * n_cpus` within your machine's memory budget.
 
 ### Optional Hardware Limits (Linux)
 
 To reproduce the exact resource constraints used in our experiments (e.g., 32 GB RAM and 10 dedicated CPU cores on a Linux host with `systemd`), wrap the execution command:
 
 ```bash
-systemd-run --user --scope -p MemoryMax=32G taskset -c 0-9 bash scripts/run_example.sh
+systemd-run --user --scope -p MemoryMax=32G taskset -c 0-9 bash scripts/flags.sh
 ```
 
 *(Adjust the core range `0-9` according to your machine's available CPUs.)*
