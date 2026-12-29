@@ -13,6 +13,14 @@ auto_meka/
 └── README.md
 ```
 
+## Setup
+
+Download `AutoMLC-master.zip` from the official Auto-MEKA/AutoMLC repository (https://github.com/alexgcdev/AutoMLC) and extract it inside the `auto_meka/` directory so that the `AutoMLC-master/` folder sits alongside `datasets/`, `results/`, and `scripts/`:
+
+```text
+auto_meka/AutoMLC-master/
+```
+
 ## Requirements
 
 - **Java:** Java installed and accessible via `java` on your `PATH`
