@@ -1,0 +1,209 @@
+Mean values:
+Macro F1 (test): 0.63976948572701
+Macro F-score (test): [0.682463181423975, 0.6303183767665164, 0.6065268989905386]
+Limit time: 120
+------------------------------
+auto-sklearn results:
+  Dataset name: d6fe7228-0386-11f2-8fea-9c305bfc0c57
+  Metric: f1_macro
+  Best validation score: 0.661654
+  Number of target algorithm runs: 29
+  Number of successful target algorithm runs: 24
+  Number of crashed target algorithm runs: 5
+  Number of target algorithms that exceeded the time limit: 0
+  Number of target algorithms that exceeded the memory limit: 0
+
+Metric CV results:
+ rank_test_scores param_classifier:__choice__  mean_test_score
+               13               random_forest         0.519909
+               11               random_forest         0.562968
+               10               random_forest         0.565653
+                8               random_forest         0.581705
+                7                 extra_trees         0.583299
+               16                 extra_trees         0.514598
+                6                         mlp         0.597301
+               19               random_forest         0.465944
+               12               random_forest         0.553064
+               20                 extra_trees         0.457302
+                3                 extra_trees         0.625538
+                1                         mlp         0.661654
+               15               random_forest         0.515843
+               14                 extra_trees         0.517709
+               18                 extra_trees         0.472787
+               22               random_forest         0.428441
+                5               random_forest         0.607864
+                2               random_forest         0.660953
+               21               random_forest         0.429419
+                4                 extra_trees         0.623631
+                9               random_forest         0.568522
+               17                bernoulli_nb         0.499183
+               23                 extra_trees         0.413399
+               24                         lda         0.000000
+
+Macro F1 (train): 0.6616540490736431
+Classifier: mlp
+
+Configuration(values={
+  'balancing:strategy': 'none',
+  'classifier:__choice__': 'mlp',
+  'classifier:mlp:activation': 'tanh',
+  'classifier:mlp:alpha': 2.5550223982458062e-06,
+  'classifier:mlp:batch_size': 'auto',
+  'classifier:mlp:beta_1': 0.9,
+  'classifier:mlp:beta_2': 0.999,
+  'classifier:mlp:early_stopping': 'train',
+  'classifier:mlp:epsilon': 1e-08,
+  'classifier:mlp:hidden_layer_depth': 3,
+  'classifier:mlp:learning_rate_init': 0.00027271287919467994,
+  'classifier:mlp:n_iter_no_change': 32,
+  'classifier:mlp:num_nodes_per_layer': 54,
+  'classifier:mlp:shuffle': 'True',
+  'classifier:mlp:solver': 'adam',
+  'classifier:mlp:tol': 0.0001,
+  'data_preprocessor:__choice__': 'feature_type',
+  'data_preprocessor:feature_type:numerical_transformer:imputation:strategy': 'mean',
+  'data_preprocessor:feature_type:numerical_transformer:rescaling:__choice__': 'standardize',
+  'feature_preprocessor:__choice__': 'extra_trees_preproc_for_classification',
+  'feature_preprocessor:extra_trees_preproc_for_classification:bootstrap': 'False',
+  'feature_preprocessor:extra_trees_preproc_for_classification:criterion': 'entropy',
+  'feature_preprocessor:extra_trees_preproc_for_classification:max_depth': 'None',
+  'feature_preprocessor:extra_trees_preproc_for_classification:max_features': 0.7171678618990129,
+  'feature_preprocessor:extra_trees_preproc_for_classification:max_leaf_nodes': 'None',
+  'feature_preprocessor:extra_trees_preproc_for_classification:min_impurity_decrease': 0.0,
+  'feature_preprocessor:extra_trees_preproc_for_classification:min_samples_leaf': 4,
+  'feature_preprocessor:extra_trees_preproc_for_classification:min_samples_split': 17,
+  'feature_preprocessor:extra_trees_preproc_for_classification:min_weight_fraction_leaf': 0.0,
+  'feature_preprocessor:extra_trees_preproc_for_classification:n_estimators': 100,
+})
+
+------------------------------
+auto-sklearn results:
+  Dataset name: f5cebec9-0386-11f2-8fea-9c305bfc0c57
+  Metric: f1_macro
+  Best validation score: 0.677609
+  Number of target algorithm runs: 26
+  Number of successful target algorithm runs: 21
+  Number of crashed target algorithm runs: 5
+  Number of target algorithms that exceeded the time limit: 0
+  Number of target algorithms that exceeded the memory limit: 0
+
+Metric CV results:
+ rank_test_scores param_classifier:__choice__  mean_test_score
+                6               random_forest         0.642483
+               10               random_forest         0.622923
+                8               random_forest         0.625989
+                5               random_forest         0.643382
+                9                 extra_trees         0.624534
+               16               random_forest         0.573078
+               14                 extra_trees         0.609896
+                3                         mlp         0.651366
+                1                 extra_trees         0.677609
+                4                 extra_trees         0.646180
+               18               random_forest         0.552998
+               13               random_forest         0.615188
+               19                 extra_trees         0.542562
+                2                         mlp         0.665395
+               12               random_forest         0.621417
+               17                 extra_trees         0.563293
+               11               random_forest         0.621885
+                7               random_forest         0.629994
+               20               liblinear_svc         0.072263
+               15               random_forest         0.574584
+               21                         lda         0.000000
+
+Macro F1 (train): 0.6776091105956468
+Classifier: extra_trees
+
+Configuration(values={
+  'balancing:strategy': 'none',
+  'classifier:__choice__': 'extra_trees',
+  'classifier:extra_trees:bootstrap': 'False',
+  'classifier:extra_trees:criterion': 'entropy',
+  'classifier:extra_trees:max_depth': 'None',
+  'classifier:extra_trees:max_features': 0.6128603428070196,
+  'classifier:extra_trees:max_leaf_nodes': 'None',
+  'classifier:extra_trees:min_impurity_decrease': 0.0,
+  'classifier:extra_trees:min_samples_leaf': 1,
+  'classifier:extra_trees:min_samples_split': 3,
+  'classifier:extra_trees:min_weight_fraction_leaf': 0.0,
+  'data_preprocessor:__choice__': 'feature_type',
+  'data_preprocessor:feature_type:numerical_transformer:imputation:strategy': 'most_frequent',
+  'data_preprocessor:feature_type:numerical_transformer:rescaling:__choice__': 'robust_scaler',
+  'data_preprocessor:feature_type:numerical_transformer:rescaling:robust_scaler:q_max': 0.8601586365248128,
+  'data_preprocessor:feature_type:numerical_transformer:rescaling:robust_scaler:q_min': 0.052862156055921525,
+  'feature_preprocessor:__choice__': 'no_preprocessing',
+})
+
+------------------------------
+auto-sklearn results:
+  Dataset name: 1678b3d5-0387-11f2-8fea-9c305bfc0c57
+  Metric: f1_macro
+  Best validation score: 0.688623
+  Number of target algorithm runs: 27
+  Number of successful target algorithm runs: 23
+  Number of crashed target algorithm runs: 4
+  Number of target algorithms that exceeded the time limit: 0
+  Number of target algorithms that exceeded the memory limit: 0
+
+Metric CV results:
+ rank_test_scores param_classifier:__choice__  mean_test_score
+               11               random_forest         0.619163
+                4               random_forest         0.640199
+                8               random_forest         0.625929
+               10               random_forest         0.621882
+                9                 extra_trees         0.623294
+                6                 extra_trees         0.630013
+               17               random_forest         0.541546
+               20                 extra_trees         0.511467
+                3                 extra_trees         0.647399
+               19               random_forest         0.518928
+               12                         mlp         0.614632
+               14               random_forest         0.580179
+               18                 extra_trees         0.519148
+               15               random_forest         0.549293
+                5                 extra_trees         0.630453
+                1                         mlp         0.688623
+               21               liblinear_svc         0.102699
+               22                         lda         0.000000
+               13               random_forest         0.592120
+                2               random_forest         0.647506
+               16               random_forest         0.546288
+                7               random_forest         0.629739
+               22                         qda         0.000000
+
+Macro F1 (train): 0.6886229262169111
+Classifier: mlp
+
+Configuration(values={
+  'balancing:strategy': 'none',
+  'classifier:__choice__': 'mlp',
+  'classifier:mlp:activation': 'tanh',
+  'classifier:mlp:alpha': 2.5550223982458062e-06,
+  'classifier:mlp:batch_size': 'auto',
+  'classifier:mlp:beta_1': 0.9,
+  'classifier:mlp:beta_2': 0.999,
+  'classifier:mlp:early_stopping': 'train',
+  'classifier:mlp:epsilon': 1e-08,
+  'classifier:mlp:hidden_layer_depth': 3,
+  'classifier:mlp:learning_rate_init': 0.00027271287919467994,
+  'classifier:mlp:n_iter_no_change': 32,
+  'classifier:mlp:num_nodes_per_layer': 54,
+  'classifier:mlp:shuffle': 'True',
+  'classifier:mlp:solver': 'adam',
+  'classifier:mlp:tol': 0.0001,
+  'data_preprocessor:__choice__': 'feature_type',
+  'data_preprocessor:feature_type:numerical_transformer:imputation:strategy': 'mean',
+  'data_preprocessor:feature_type:numerical_transformer:rescaling:__choice__': 'standardize',
+  'feature_preprocessor:__choice__': 'extra_trees_preproc_for_classification',
+  'feature_preprocessor:extra_trees_preproc_for_classification:bootstrap': 'False',
+  'feature_preprocessor:extra_trees_preproc_for_classification:criterion': 'entropy',
+  'feature_preprocessor:extra_trees_preproc_for_classification:max_depth': 'None',
+  'feature_preprocessor:extra_trees_preproc_for_classification:max_features': 0.7171678618990129,
+  'feature_preprocessor:extra_trees_preproc_for_classification:max_leaf_nodes': 'None',
+  'feature_preprocessor:extra_trees_preproc_for_classification:min_impurity_decrease': 0.0,
+  'feature_preprocessor:extra_trees_preproc_for_classification:min_samples_leaf': 4,
+  'feature_preprocessor:extra_trees_preproc_for_classification:min_samples_split': 17,
+  'feature_preprocessor:extra_trees_preproc_for_classification:min_weight_fraction_leaf': 0.0,
+  'feature_preprocessor:extra_trees_preproc_for_classification:n_estimators': 100,
+})
+
