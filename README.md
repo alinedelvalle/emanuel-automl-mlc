@@ -8,15 +8,16 @@ This repository contains the source code, partitioned datasets, and baseline met
 
 | Directory | Description | Documentation |
 | :--- | :--- | :--- |
-| [`datasets/`](./datasets) | Partitioned 3-fold datasets compressed as `.tar.gz` archives | See below |
+| [`datasets/`](./datasets) | Partitioned 3-fold datasets compressed as `.tar.gz` archives | See folder `datasets/` |
 | [`emanuel/`](./emanuel) | **EMANUEL**: Proposed evolutionary multi-objective method (NSGA-II + MEKA/WEKA) | [`emanuel/README.md`](./emanuel/README.md) |
-| [`baselines/`](./baselines) | Baseline methods used for experimental comparison | See below |
+| [`baselines/`](./baselines) | Baseline methods used for experimental comparison | See baselines below |
 
 ### Baselines
 
 | Subdirectory | Description | Documentation |
 | :--- | :--- | :--- |
 | [`baselines/random_search/`](./baselines/random_search) | **Random Search**: Baseline random search implementation for multi-label classification | [`baselines/random_search/README.md`](./baselines/random_search/README.md) |
+| [`baselines/auto_meka/`](./baselines/auto_meka) | **Auto-MEKA**: Auto-MEKA (`AutoMEKA_StdGGP`) baseline for multi-label classification | [`baselines/auto_meka/README.md`](./baselines/auto_meka/README.md) |
 | `baselines/[other_baseline]/` | Additional baseline method *(update or remove as needed)* | `baselines/[other_baseline]/README.md` |
 
 ---
