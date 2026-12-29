@@ -1,0 +1,36 @@
+#Generation: 0
+#pos: 4--phenotypeHistory: 
+#pos: 3--phenotypeHistory: 
+#pos: 2--phenotypeHistory: 
+#pos: 1--phenotypeHistory: 
+#pos: 0--phenotypeHistory: threshold 0.646324208805801 PSt 0 1 TAN 
+#Generation: 1
+#pos: 4--phenotypeHistory: 
+#pos: 3--phenotypeHistory: 
+#pos: 2--phenotypeHistory: 
+#pos: 1--phenotypeHistory: threshold 0.646324208805801 PSt 0 1 TAN 
+#pos: 0--phenotypeHistory: threshold PCut1 PCC TabuSearch 
+#Generation: 0
+#pos: 4--phenotypeHistory: 
+#pos: 3--phenotypeHistory: 
+#pos: 2--phenotypeHistory: 
+#pos: 1--phenotypeHistory: 
+#pos: 0--phenotypeHistory: threshold PCutL LP LogisticModelTrees 45 False False True False False False 
+#Generation: 1
+#pos: 4--phenotypeHistory: 
+#pos: 3--phenotypeHistory: 
+#pos: 2--phenotypeHistory: 
+#pos: 1--phenotypeHistory: threshold PCutL LP LogisticModelTrees 45 False False True False False False 
+#pos: 0--phenotypeHistory: threshold PCut1 FW JRip 3.7825165832105494 False True 2 
+#Generation: 0
+#pos: 4--phenotypeHistory: 
+#pos: 3--phenotypeHistory: 
+#pos: 2--phenotypeHistory: 
+#pos: 1--phenotypeHistory: 
+#pos: 0--phenotypeHistory: threshold 0.5899504709183345 PCC LogisticModelTrees 52 False True False False False False 
+#Generation: 1
+#pos: 4--phenotypeHistory: 
+#pos: 3--phenotypeHistory: 
+#pos: 2--phenotypeHistory: 
+#pos: 1--phenotypeHistory: threshold 0.5899504709183345 PCC LogisticModelTrees 52 False True False False False False 
+#pos: 0--phenotypeHistory: threshold PCutL PCC LogisticModelTrees 52 False True False False False False 

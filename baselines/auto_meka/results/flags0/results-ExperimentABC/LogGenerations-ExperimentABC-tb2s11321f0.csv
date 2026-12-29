@@ -1,0 +1,657 @@
+#Generation: 0
+threshold PCut1 MCC 546 87 AUROC-macro-averaged LogisticModelTrees 28 True True False True True False #0.0
+threshold PCut1 RT SeqMinOptimization 1.3172187927428327 2 True PolyKernel 2.7390122025689254 False #0.0
+threshold 0.7395818643081831 FW PART 41 False False #0.316
+threshold 0.7865736394209958 FW LogisticRegression 8.184831517833073 #0.31825000000000003
+threshold 0.4929131871275595 RT TabuSearch #0.32825000000000004
+threshold 0.4805262378702184 RT LogisticModelTrees 44 False True False True False False #0.33775
+threshold PCut1 BRq 0.26959200115302295 J48 True 18 False True True True #0.34725
+threshold PCut1 BRq 0.2029761351890055 J48 0.15314020967611108 True 56 False True False True #0.34725
+threshold PCut1 BRq 0.2005142397319436 NaiveBayes uke #0.38475000000000004
+threshold PCutL CC StocGradDescent 1 0.6333030766278671 True False 5.338233153694375 #0.42175
+threshold PCut1 CC J48 0.37049554216589087 True 37 True False False False #0.43324999999999997
+threshold PCutL BCC H REPTree 0.014204321436812009 55 False 2 #0.44125000000000003
+threshold PCutL RAkELd 2 0 5 PART 55 False False #0.44125000000000003
+threshold 0.27630181341967064 RAkELd 1 0 5 PART 57 False False #0.44125000000000003
+threshold PCutL MCC 1298 11 Levenshtein-distance J48 0.5171252858046473 True 57 True True True True #0.44125000000000003
+threshold PCutL RAkELd 1 3 4 J48 True 63 True False True False #0.44125000000000003
+threshold PCut1 CC J48 0.5976204902345745 False 40 False False False False #0.442
+threshold PCutL BRq 0.31397889508562604 MultiLayerPerc 0.6612398764574365 0.08418674868117748 i False False True #0.44425000000000003
+threshold PCutL BRq 0.4309921205556208 KStar 9 False m #0.4445
+threshold PCutL RT RandomForest 2 19 8 #0.44775
+threshold 0.5291393072911036 BRq 0.48286134672925834 NaiveBayes None #0.44925000000000004
+threshold 0.7023889391807503 LP PART 34 False True 2 #0.44975
+threshold 0.7587731037768467 PSt 5 5 DT auc False BestFirst 1 #0.45025
+threshold PCutL PS 2 3 MultiLayerPerc 0.6580849579340619 0.5055006498222445 i True False False #0.45125000000000004
+threshold PCut1 PS 4 1 RandomForest 144 13 13 #0.45325
+threshold 0.369955229772683 CCq 0.5107267543573745 PART 24 True False #0.4535
+threshold 0.9672574386297146 CCq 0.405890679474867 DT auc True GreedyStepwise 3 #0.45424999999999993
+threshold PCutL FW J48 0.5193544432846885 True 53 True False True True #0.45674999999999993
+threshold PCutL FW PART 64 True True 5 #0.45674999999999993
+threshold 0.013372028032248351 LP RandomForest 185 11 8 #0.45699999999999996
+threshold 0.0344382165681304 PSt 2 2 JRip 2.3025810493602523 True False 1 #0.46325
+threshold PCut1 BCC Ibf JRip 3.7825165832105494 False True 2 #0.46475
+threshold 0.08259621716915044 CC SeqMinOptimization 0.5515923093680187 0 True RBFKernel 0.8318408873441341 #0.4660000000000001
+threshold 0.35178656178468504 PSt 1 3 LogisticModelTrees 4 False False True False True True 0.8795698034951375 #0.467
+threshold PCutL PS 4 3 KNN 54 False None #0.46775000000000005
+threshold PCutL BR J48 0.5129646369356934 True 42 True True False True #0.46799999999999997
+threshold PCutL RT JRip 2.0139396311779723 True True 4 #0.46825000000000006
+threshold PCutL PCC REPTree 0.07788804723928582 58 True 10 #0.46825000000000006
+threshold PCutL LP RandomForest 71 4 12 #0.47300000000000003
+threshold PCut1 PSt 4 2 REPTree 0.0499054081862278 55 False 20 #0.47325000000000006
+threshold 0.054548312737723204 PCC LogisticRegression 6.043417834494248 #0.47750000000000004
+threshold PCutL CCq 0.7536477492502018 SeqMinOptimization 0.5510780218560569 0 False RBFKernel 0.49296878135524214 #0.47824999999999995
+threshold PCutL BCC None KStar 42 True m #0.48175
+threshold PCutL BR REPTree 0.03021565085816237 16 False 11 #0.483
+threshold 0.504598076534405 ML-BPNN 316 17 0.0237644435259068 0.3510396067090051 #0.48574999999999996
+threshold PCut1 ML-BPNN 819 9 0.027793565379283472 0.5338146011425773 #0.486
+threshold PCutL ML-BPNN 620 8 0.057211283313392224 0.5684150915922886 #0.48700000000000004
+threshold 0.6154954084750455 ML-BPNN 755 13 0.06781104271975201 0.4968642710043068 #0.4877500000000001
+threshold PCutL BR StocGradDescent 0 0.3211618409475661 False True 5.700927601000257 #0.4895
+threshold PCut1 ML-BPNN 476 8 0.09640483902252153 0.6475342078950759 #0.49025
+threshold PCutL CC KStar 25 False n #0.4905
+threshold 0.5042589023666176 CC KStar 26 False m #0.4905
+threshold PCutL ML-BPNN 861 10 0.08492966197787367 0.4731839481787799 #0.49075
+threshold 0.27771361115112814 PCC JRip 3.6216036459515726 False False 1 #0.49075
+threshold PCut1 LP LogisticModelTrees 19 False True True False False False #0.491
+threshold PCut1 RAkEL 11 3 2 4 KStar 21 False n #0.492
+threshold PCut1 PCC PART 59 False True 4 #0.49225
+threshold PCutL RT MultiLayerPerc 0.8701249113267097 0.8710575728121477 o False True True #0.49275
+threshold PCut1 ML-BPNN 307 18 0.020550741827726277 0.4879731175623675 #0.49525
+threshold 0.12138976809008617 RAkEL 5 2 1 3 LogisticModelTrees 57 False False True False True False #0.497
+threshold PCut1 ML-BPNN 48 13 0.05157894506593086 0.5683214225293776 #0.49724999999999997
+threshold PCut1 MCC 946 45 Accuracy REPTree 0.04622812795981373 10 True 17 #0.50075
+threshold PCutL PSt 2 2 TAN #0.5015000000000001
+threshold PCutL RT PART 45 True False #0.50225
+threshold 0.06677835040814073 RAkEL 14 2 2 3 RandomForest 72 14 14 #0.503
+threshold 0.9803588416184148 PCC SeqMinOptimization 1.177346826189148 1 False Puk 0.7064409663377286 3.127285567999979 #0.50575
+threshold PCut1 ML-BPNN 608 9 0.013028684875164426 0.27059132012113046 #0.508
+threshold PCut1 ML-BPNN 331 13 0.012971552837290345 0.2554372768878863 #0.5095000000000001
+threshold 0.834499047761923 CCq 0.6855092893573586 TAN #0.51
+threshold PCut1 BRq 0.6991972729562014 RandomForest 20 25 11 #0.51025
+threshold PCutL RAkELd 1 4 2 LogisticModelTrees 7 True False False True True True 0.6052031577455591 #0.5105000000000001
+threshold 0.9000894651727249 CCq 0.7173227716649409 NaiveBayes uke #0.511
+threshold PCutL PS 5 1 SeqMinOptimization 1.2613435231929313 0 False PolyKernel 0.8735315931557404 False #0.51175
+threshold PCut1 BCC I J48 0.4343524338744803 True 21 True False False True #0.51325
+threshold PCutL BR LogisticRegression 2.356896946097377 #0.5135000000000001
+threshold 0.4871461333169499 CC NaiveBayes uke #0.517
+threshold PCut1 LP MultiLayerPerc 0.44950959904524035 0.23294970473465915 a False False False #0.5237499999999999
+threshold 0.19881572963236527 FW PART 22 True False #0.52525
+threshold 0.1740854884787706 PSt 4 2 J48 True 32 False True True False #0.5257499999999999
+threshold PCut1 RAkELd 1 0 2 DT mae True GreedyStepwise 4 #0.5305
+threshold 0.06456474109362387 FW NaiveBayes uke #0.5315000000000001
+threshold PCutL RAkEL 5 2 5 2 DT auc False BestFirst 3 #0.532
+threshold PCutL PCC DT acc False GreedyStepwise 3 #0.53225
+threshold PCut1 FW RandomForest 53 7 14 #0.5325
+threshold PCut1 CC JRip 3.616677507131605 False False 4 #0.53375
+threshold PCut1 RAkELd 2 2 1 PART 9 False False #0.534
+threshold PCutL CC LogisticRegression 4.46160007901966 #0.5357500000000001
+threshold 0.5948475655294724 RAkELd 1 0 2 J48 0.28298888483041795 True 2 False True True True #0.54025
+threshold PCutL PCC LogisticRegression 9.17675724742749 #0.5405
+threshold 0.3891952600224672 PCC JRip 2.6595609830430154 True True 3 #0.54625
+threshold PCut1 BCC L TabuSearch #0.55375
+threshold PCut1 CC MultiLayerPerc 0.30394518443271107 0.10368488969370471 i False True False #0.556
+threshold 0.15685241631276747 PSt 1 1 TAN #0.56
+threshold 0.5899504709183345 PCC LogisticModelTrees 52 False True False False False False #0.56075
+threshold PCut1 PCC RandomForest 190 5 19 #0.56125
+threshold PCutL CCq 0.7856881624824286 DT rmse False BestFirst 4 #0.56175
+threshold 0.9469003374085202 RAkEL 6 3 4 3 KNN 33 False F #0.56425
+threshold PCutL RAkELd 3 0 4 DT acc False BestFirst 1 #0.5694999999999999
+threshold PCutL LP LogisticModelTrees 45 False False True False False False #0.57925
+threshold 0.646324208805801 PSt 0 1 TAN #0.581
+#Generation: 1
+threshold PCut1 MCC 946 45 Accuracy DT acc True BestFirst 4 #0.0
+threshold 0.8721660865084748 CC SeqMinOptimization 0.5515923093680187 0 True RBFKernel 0.8318408873441341 #0.33825
+threshold PCutL RAkELd 3 0 4 KStar 9 False m #0.435
+threshold PCutL BRq 0.4309921205556208 KStar 9 False m #0.4445
+threshold 0.27771361115112814 PS 4 3 KNN 54 False None #0.44700000000000006
+threshold PCut1 CC NaiveBayes uke #0.4495
+threshold PCutL CC NaiveBayes uke #0.4495
+threshold 0.06677835040814073 PS 5 1 SeqMinOptimization 1.2613435231929313 0 False PolyKernel 0.8735315931557404 False #0.45799999999999996
+threshold 0.9672574386297146 CCq 0.405890679474867 LogisticRegression 9.17675724742749 #0.46275
+threshold 0.2813120016546168 PSt 5 5 DT auc False BestFirst 1 #0.47
+threshold PCutL FW J48 0.5193544432846885 True 53 False False True True #0.47
+threshold PCut1 PSt 4 2 REPTree 0.0499054081862278 55 False 20 #0.47325000000000006
+threshold 0.1740854884787706 CCq 0.7536477492502018 SeqMinOptimization 0.5510780218560569 0 False RBFKernel 0.49296878135524214 #0.47600000000000003
+threshold PCutL ML-BPNN 331 13 0.012971552837290345 0.2554372768878863 #0.47700000000000004
+threshold PCutL CCq 0.7536477492502018 SeqMinOptimization 0.5510780218560569 0 False RBFKernel 0.49296878135524214 #0.47824999999999995
+threshold PCutL BRq 0.48286134672925834 KNN 21 False I #0.48275
+threshold PCutL CCq 0.7173227716649409 NaiveBayes uke #0.4855
+threshold PCutL FW RandomForest 190 20 19 #0.48650000000000004
+threshold 0.06456474109362387 FW StocGradDescent 0 0.3211618409475661 False True 5.700927601000257 #0.4885
+threshold PCutL CC KStar 25 False n #0.4905
+threshold 0.5042589023666176 CC KStar 26 False m #0.4905
+threshold PCutL ML-BPNN 861 10 0.08492966197787367 0.4731839481787799 #0.49075
+threshold PCutL ML-BPNN 861 10 0.08492966197787367 0.4731839481787799 #0.49075
+threshold PCut1 ML-BPNN 476 8 0.09640483902252153 0.794220617990683 #0.49125
+threshold PCut1 RAkEL 11 3 2 4 KStar 21 False n #0.492
+threshold PCutL BR NaiveBayes uke #0.49325
+threshold 0.3891952600224672 PCC PART 64 True True 5 #0.49575
+threshold PCut1 RT PART 45 True False #0.49575
+threshold PCut1 PCC J48 True 53 True False True True #0.49575
+threshold PCut1 BR REPTree 0.03021565085816237 16 False 11 #0.49575
+threshold PCut1 ML-BPNN 48 13 0.05157894506593086 0.5683214225293776 #0.49724999999999997
+threshold 0.19881572963236527 FW NaiveBayes uke #0.49875
+threshold 0.15685241631276747 ML-BPNN 819 9 0.027793565379283472 0.5338146011425773 #0.49925
+threshold PCutL PSt 2 2 TAN #0.5015000000000001
+threshold PCutL RT PART 45 True False #0.50225
+threshold 0.6154954084750455 BR StocGradDescent 0 0.3211618409475661 False True 5.700927601000257 #0.50525
+threshold 0.9803588416184148 PCC SeqMinOptimization 1.177346826189148 1 False Puk 0.7064409663377286 3.127285567999979 #0.50575
+threshold PCutL RAkELd 1 4 2 LogisticModelTrees 7 True False False True True True 0.6052031577455591 #0.5105000000000001
+threshold 0.9000894651727249 CCq 0.7173227716649409 NaiveBayes uke #0.511
+threshold PCut1 BCC I J48 0.4343524338744803 True 21 True False False True #0.51325
+threshold PCutL ML-BPNN 755 13 0.06781104271975201 0.4968642710043068 #0.51325
+threshold PCutL RAkEL 6 3 4 3 KNN 33 False I #0.5145
+threshold PCutL RAkEL 14 2 2 3 RandomForest 72 14 14 #0.515
+threshold 0.4871461333169499 ML-BPNN 48 13 0.05157894506593086 0.5683214225293776 #0.51875
+threshold 0.19881572963236527 FW JRip 2.6595609830430154 True True 3 #0.51875
+threshold PCutL ML-BPNN 48 13 0.05157894506593086 0.5683214225293776 #0.51875
+threshold 0.8093664219501684 ML-BPNN 792 16 0.01762174697968069 0.6014748717487153 #0.52075
+threshold PCutL PCC DT auc True GreedyStepwise 3 #0.52125
+threshold PCut1 LP LogisticRegression 9.17675724742749 #0.52175
+threshold PCut1 LP NaiveBayes uke #0.52275
+threshold PCut1 LP MultiLayerPerc 0.44950959904524035 0.23294970473465915 a False False False #0.5237499999999999
+threshold 0.1740854884787706 PSt 4 2 J48 True 21 False True True False #0.52425
+threshold 0.08259621716915044 CC KNN 17 False F #0.52525
+threshold 0.1740854884787706 PSt 4 2 J48 True 32 False True True False #0.5257499999999999
+threshold PCut1 RAkELd 1 0 2 DT mae True GreedyStepwise 4 #0.5305
+threshold 0.06456474109362387 FW NaiveBayes uke #0.5315000000000001
+threshold 0.06456474109362387 FW NaiveBayes uke #0.5315000000000001
+threshold 0.06456474109362387 FW NaiveBayes uke #0.5315000000000001
+threshold PCutL RAkEL 5 2 5 2 DT auc False BestFirst 3 #0.532
+threshold PCutL PCC DT acc False GreedyStepwise 3 #0.53225
+threshold PCut1 RT MultiLayerPerc 0.8701249113267097 0.8710575728121477 o False True True #0.53225
+threshold PCutL LP TAN #0.533
+threshold PCut1 CC JRip 3.616677507131605 False False 4 #0.53375
+threshold PCut1 RAkELd 2 2 1 PART 9 False False #0.534
+threshold PCut1 PCC RandomForest 190 23 19 #0.53425
+threshold PCutL PCC JRip 3.6216036459515726 False False 1 #0.53575
+threshold PCutL CC LogisticRegression 4.46160007901966 #0.5357500000000001
+threshold PCut1 PCC RandomForest 139 7 19 #0.5357500000000001
+threshold PCutL CCq 0.7536477492502018 SeqMinOptimization 1.258421514695943 0 False RBFKernel 0.49296878135524214 #0.53925
+threshold PCutL PCC LogisticRegression 9.17675724742749 #0.5405
+threshold PCutL PCC LogisticRegression 9.17675724742749 #0.5405
+threshold PCut1 RAkELd 1 0 2 J48 0.4343524338744803 True 21 True False False True #0.5405
+threshold PCutL PSt 4 2 J48 True 32 True True True False #0.5407500000000001
+threshold PCutL PSt 4 2 J48 True 32 False True True False #0.5407500000000001
+threshold PCutL PCC MultiLayerPerc 0.44950959904524035 0.23294970473465915 a False False False #0.54125
+threshold 0.26034194386723486 PSt 2 2 TAN #0.5442499999999999
+threshold 0.27771361115112814 PCC JRip 3.6216036459515726 True False 1 #0.54625
+threshold PCut1 BCC I J48 0.4343524338744803 True 21 False False False True #0.5487500000000001
+threshold 0.1740854884787706 CCq 0.7856881624824286 DT mae False BestFirst 4 #0.552
+threshold 0.9000894651727249 LP LogisticModelTrees 45 False False True False False False #0.5535
+threshold PCut1 LP LogisticModelTrees 45 False False True False False False #0.5535
+threshold PCutL LP LogisticModelTrees 19 False True True False False False #0.5535
+threshold PCut1 PSt 1 1 TAN #0.554
+threshold PCut1 BCC I DT mae True GreedyStepwise 4 #0.5545
+threshold 0.3891952600224672 PCC JRip 2.6595609830430154 False True 3 #0.55475
+threshold 0.5899504709183345 PCC LogisticModelTrees 52 False True False False False False #0.56075
+threshold PCut1 BCC L LogisticModelTrees 52 True True False False False False #0.56125
+threshold PCut1 PCC RandomForest 190 5 19 #0.56125
+threshold 0.3891952600224672 PCC PART 22 True False #0.56375
+threshold 0.9469003374085202 RAkEL 6 3 4 3 KNN 33 False F #0.56425
+threshold PCut1 BCC I J48 0.4343524338744803 True 32 True False False True #0.5647500000000001
+threshold PCut1 PCC TAN #0.5655
+threshold PCutL CCq 0.7856881624824286 MultiLayerPerc 0.44950959904524035 0.23294970473465915 a False False False #0.5660000000000001
+threshold PCut1 LP DT rmse False BestFirst 4 #0.5675
+threshold 0.12138976809008617 RAkEL 9 1 4 4 LogisticModelTrees 57 False False True False True False #0.5685
+threshold PCutL FW JRip 2.6595609830430154 True True 3 #0.5720000000000001
+threshold 0.9000894651727249 CCq 0.7173227716649409 LogisticModelTrees 19 False True True False False False #0.5785
+threshold 0.646324208805801 PSt 0 1 TAN #0.581
+threshold 0.646324208805801 PSt 0 1 LogisticModelTrees 45 False False True False False False #0.58475
+threshold PCut1 PCC TabuSearch #0.6085
+==============================================
+Evaluating the best ones...
+threshold 0.646324208805801 PSt 0 1 TAN #0.527
+==============================================
+###TESTING
+Comand line on the test phase: [timeout, 900s, java, -Xmx2g, -cp, weka.jar:meka.jar, meka.classifiers.multilabel.PSt, -N, 0, -P, 1, -threshold, 0.646324208805801, -t, Learning-60000.arff, -T, Validation-60000.arff, -verbosity, 6, , -W, weka.classifiers.bayes.BayesNet, --, -D, -Q, weka.classifiers.bayes.net.search.local.TAN, -do-not-check-capabilities]
+Comand line on the test phase: [timeout, 900s, java, -Xmx2g, -cp, weka.jar:meka.jar, meka.classifiers.multilabel.PSt, -N, 0, -P, 1, -threshold, 0.646324208805801, -t, /media/dellvale/Dados/Doutorado/EXPERIMENTOS_V2/Experimento1/github/auto_meka/datasets/flags/evaluation/flags_fold0_train.arff, -T, /media/dellvale/Dados/Doutorado/EXPERIMENTOS_V2/Experimento1/github/auto_meka/datasets/flags/evaluation/flags_fold0_test.arff, -verbosity, 6, , -W, weka.classifiers.bayes.BayesNet, --, -D, -Q, weka.classifiers.bayes.net.search.local.TAN, -do-not-check-capabilities]
+==============================================
+==============================================
+Evaluating the best ones...
+threshold 0.646324208805801 PSt 0 1 TAN #0.5467500000000001
+threshold PCut1 PCC TabuSearch #0.5535
+==============================================
+###TESTING
+Comand line on the test phase: [timeout, 900s, java, -Xmx2g, -cp, weka.jar:meka.jar, meka.classifiers.multilabel.PCC, -threshold, PCut1, -t, Learning-120000.arff, -T, Validation-120000.arff, -verbosity, 6, , -W, weka.classifiers.bayes.BayesNet, --, -D, -Q, weka.classifiers.bayes.net.search.local.TabuSearch, -do-not-check-capabilities]
+Comand line on the test phase: [timeout, 900s, java, -Xmx2g, -cp, weka.jar:meka.jar, meka.classifiers.multilabel.PCC, -threshold, PCut1, -t, /media/dellvale/Dados/Doutorado/EXPERIMENTOS_V2/Experimento1/github/auto_meka/datasets/flags/evaluation/flags_fold0_train.arff, -T, /media/dellvale/Dados/Doutorado/EXPERIMENTOS_V2/Experimento1/github/auto_meka/datasets/flags/evaluation/flags_fold0_test.arff, -verbosity, 6, , -W, weka.classifiers.bayes.BayesNet, --, -D, -Q, weka.classifiers.bayes.net.search.local.TabuSearch, -do-not-check-capabilities]
+==============================================
+#Generation: 0
+threshold PCut1 MCC 546 87 AUROC-macro-averaged LogisticModelTrees 28 True True False True True False #0.0
+threshold PCut1 RT SeqMinOptimization 1.3172187927428327 2 True PolyKernel 2.7390122025689254 False #0.0
+threshold 0.7395818643081831 FW PART 41 False False #0.31000000000000005
+threshold 0.4929131871275595 RT TabuSearch #0.313
+threshold 0.7865736394209958 FW LogisticRegression 8.184831517833073 #0.31975
+threshold 0.4805262378702184 RT LogisticModelTrees 44 False True False True False False #0.33025000000000004
+threshold PCut1 BRq 0.2029761351890055 J48 0.15314020967611108 True 56 False True False True #0.351
+threshold 0.7587731037768467 PSt 5 5 DT auc False BestFirst 1 #0.39349999999999996
+threshold PCut1 BRq 0.2005142397319436 NaiveBayes uke #0.39849999999999997
+threshold PCutL CC StocGradDescent 1 0.6333030766278671 True False 5.338233153694375 #0.42675
+threshold PCutL BRq 0.31397889508562604 MultiLayerPerc 0.6612398764574365 0.08418674868117748 i False False True #0.43799999999999994
+threshold PCutL BCC H REPTree 0.014204321436812009 55 False 2 #0.4395
+threshold 0.7023889391807503 LP PART 34 False True 2 #0.4395
+threshold 0.27630181341967064 RAkELd 1 0 5 PART 57 False False #0.4395
+threshold PCutL MCC 1298 11 Levenshtein-distance J48 0.5171252858046473 True 57 True True True True #0.4395
+threshold PCutL RAkELd 1 3 4 J48 True 63 True False True False #0.4395
+threshold PCutL RAkEL 5 2 5 2 DT auc False BestFirst 3 #0.44275
+threshold PCutL PS 4 3 KNN 54 False None #0.4435
+threshold PCutL FW J48 0.5193544432846885 True 53 True False True True #0.45225
+threshold PCutL FW PART 64 True True 5 #0.45225
+threshold PCutL ML-BPNN 861 10 0.08492966197787367 0.4731839481787799 #0.455
+threshold 0.504598076534405 ML-BPNN 316 17 0.0237644435259068 0.3510396067090051 #0.457
+threshold 0.35178656178468504 PSt 1 3 LogisticModelTrees 4 False False True False True True 0.8795698034951375 #0.4575
+threshold 0.6154954084750455 ML-BPNN 755 13 0.06781104271975201 0.4968642710043068 #0.458
+threshold PCutL ML-BPNN 620 8 0.057211283313392224 0.5684150915922886 #0.4585
+threshold 0.369955229772683 CCq 0.5107267543573745 PART 24 True False #0.4605
+threshold PCut1 BRq 0.26959200115302295 J48 True 18 False True True True #0.4605
+threshold 0.5291393072911036 BRq 0.48286134672925834 NaiveBayes None #0.46175
+threshold PCut1 ML-BPNN 307 18 0.020550741827726277 0.4879731175623675 #0.462
+threshold PCutL BR J48 0.5129646369356934 True 42 True True False True #0.464
+threshold PCut1 ML-BPNN 48 13 0.05157894506593086 0.5683214225293776 #0.46475
+threshold PCutL BR REPTree 0.03021565085816237 16 False 11 #0.4655
+threshold PCutL RT JRip 2.0139396311779723 True True 4 #0.4655
+threshold PCutL PCC REPTree 0.07788804723928582 58 True 10 #0.4655
+threshold PCut1 BCC Ibf JRip 3.7825165832105494 False True 2 #0.4675
+threshold PCut1 CC J48 0.5976204902345745 False 40 False False False False #0.46799999999999997
+threshold PCut1 PSt 4 2 REPTree 0.0499054081862278 55 False 20 #0.46849999999999997
+threshold PCut1 PCC PART 59 False True 4 #0.47050000000000003
+threshold PCutL BRq 0.4309921205556208 KStar 9 False m #0.471
+threshold PCut1 CC J48 0.37049554216589087 True 37 True False False False #0.47150000000000003
+threshold PCut1 ML-BPNN 476 8 0.09640483902252153 0.6475342078950759 #0.47225
+threshold PCut1 ML-BPNN 331 13 0.012971552837290345 0.2554372768878863 #0.475
+threshold PCut1 ML-BPNN 819 9 0.027793565379283472 0.5338146011425773 #0.47675
+threshold PCutL RAkELd 2 0 5 PART 55 False False #0.47825
+threshold PCut1 ML-BPNN 608 9 0.013028684875164426 0.27059132012113046 #0.47925
+threshold PCutL RT PART 45 True False #0.4805
+threshold 0.4871461333169499 CC NaiveBayes uke #0.48324999999999996
+threshold PCutL PS 2 3 MultiLayerPerc 0.6580849579340619 0.5055006498222445 i True False False #0.48325000000000007
+threshold 0.9672574386297146 CCq 0.405890679474867 DT auc True GreedyStepwise 3 #0.48475
+threshold PCutL PSt 2 2 TAN #0.48875
+threshold PCut1 BCC I J48 0.4343524338744803 True 21 True False False True #0.4895
+threshold 0.834499047761923 CCq 0.6855092893573586 TAN #0.48975
+threshold 0.054548312737723204 PCC LogisticRegression 6.043417834494248 #0.4902500000000001
+threshold PCutL RT MultiLayerPerc 0.8701249113267097 0.8710575728121477 o False True True #0.49075
+threshold PCutL CCq 0.7856881624824286 DT rmse False BestFirst 4 #0.49475
+threshold PCut1 RAkELd 1 0 2 DT mae True GreedyStepwise 4 #0.49725
+threshold 0.12138976809008617 RAkEL 5 2 1 3 LogisticModelTrees 57 False False True False True False #0.49849999999999994
+threshold 0.3891952600224672 PCC JRip 2.6595609830430154 True True 3 #0.5
+threshold 0.06456474109362387 FW NaiveBayes uke #0.50075
+threshold PCutL CCq 0.7536477492502018 SeqMinOptimization 0.5510780218560569 0 False RBFKernel 0.49296878135524214 #0.50075
+threshold PCut1 BRq 0.6991972729562014 RandomForest 20 25 11 #0.501
+threshold PCut1 CC JRip 3.616677507131605 False False 4 #0.50125
+threshold PCut1 RAkELd 2 2 1 PART 9 False False #0.5035000000000001
+threshold PCutL RAkELd 3 0 4 DT acc False BestFirst 1 #0.50725
+threshold 0.0344382165681304 PSt 2 2 JRip 2.3025810493602523 True False 1 #0.50775
+threshold PCut1 MCC 946 45 Accuracy REPTree 0.04622812795981373 10 True 17 #0.515
+threshold PCut1 CC MultiLayerPerc 0.30394518443271107 0.10368488969370471 i False True False #0.515
+threshold 0.9803588416184148 PCC SeqMinOptimization 1.177346826189148 1 False Puk 0.7064409663377286 3.127285567999979 #0.5175
+threshold 0.9000894651727249 CCq 0.7173227716649409 NaiveBayes uke #0.5175000000000001
+threshold 0.5948475655294724 RAkELd 1 0 2 J48 0.28298888483041795 True 2 False True True True #0.52025
+threshold PCutL RT RandomForest 2 19 8 #0.521
+threshold PCut1 BCC L TabuSearch #0.5225
+threshold 0.1740854884787706 PSt 4 2 J48 True 32 False True True False #0.5235
+threshold PCutL PS 5 1 SeqMinOptimization 1.2613435231929313 0 False PolyKernel 0.8735315931557404 False #0.52825
+threshold 0.19881572963236527 FW PART 22 True False #0.531
+threshold PCutL BCC None KStar 42 True m #0.5335
+threshold 0.08259621716915044 CC SeqMinOptimization 0.5515923093680187 0 True RBFKernel 0.8318408873441341 #0.5339999999999999
+threshold 0.646324208805801 PSt 0 1 TAN #0.53425
+threshold 0.27771361115112814 PCC JRip 3.6216036459515726 False False 1 #0.53625
+threshold PCutL PCC DT acc False GreedyStepwise 3 #0.537
+threshold PCut1 LP LogisticModelTrees 19 False True True False False False #0.5377500000000001
+threshold 0.9469003374085202 RAkEL 6 3 4 3 KNN 33 False F #0.53975
+threshold 0.5899504709183345 PCC LogisticModelTrees 52 False True False False False False #0.5465
+threshold PCut1 PS 4 1 RandomForest 144 13 13 #0.5469999999999999
+threshold PCutL CC KStar 25 False n #0.5485
+threshold 0.5042589023666176 CC KStar 26 False m #0.5485
+threshold PCutL CC LogisticRegression 4.46160007901966 #0.5505
+threshold 0.013372028032248351 LP RandomForest 185 11 8 #0.552
+threshold PCutL PCC LogisticRegression 9.17675724742749 #0.5542499999999999
+threshold PCut1 RAkEL 11 3 2 4 KStar 21 False n #0.55625
+threshold PCut1 LP MultiLayerPerc 0.44950959904524035 0.23294970473465915 a False False False #0.55625
+threshold PCutL RAkELd 1 4 2 LogisticModelTrees 7 True False False True True True 0.6052031577455591 #0.5575
+threshold PCutL BR StocGradDescent 0 0.3211618409475661 False True 5.700927601000257 #0.55775
+threshold PCutL BR LogisticRegression 2.356896946097377 #0.55875
+threshold PCut1 FW RandomForest 53 7 14 #0.5700000000000001
+threshold 0.15685241631276747 PSt 1 1 TAN #0.57125
+threshold PCut1 PCC RandomForest 190 5 19 #0.5735
+threshold 0.06677835040814073 RAkEL 14 2 2 3 RandomForest 72 14 14 #0.58
+threshold PCutL LP RandomForest 71 4 12 #0.58725
+threshold PCutL LP LogisticModelTrees 45 False False True False False False #0.595
+#Generation: 1
+threshold PCut1 MCC 546 87 AUROC-macro-averaged LogisticModelTrees 28 True True False True True False #0.0
+threshold PCut1 PCC SeqMinOptimization 1.0814432287333462 2 False PolyKernel 2.964376461903988 True #0.0
+threshold 0.9803588416184148 PCC PART 22 True False #0.329
+threshold 0.7587731037768467 PSt 5 5 DT auc False BestFirst 1 #0.39349999999999996
+threshold PCutL CC StocGradDescent 1 0.6333030766278671 True False 5.338233153694375 #0.42675
+threshold PCutL BRq 0.31397889508562604 MultiLayerPerc 0.6612398764574365 0.08418674868117748 i False False True #0.43799999999999994
+threshold PCut1 BR StocGradDescent 0 0.3435786672561739 False True 5.700927601000257 #0.439
+threshold 0.834499047761923 CCq 0.23899211214476954 TAN #0.44225
+threshold PCut1 RAkEL 13 1 4 2 NaiveBayes None #0.45075
+threshold 0.504598076534405 ML-BPNN 316 17 0.0237644435259068 0.3510396067090051 #0.457
+threshold 0.08259621716915044 CC PART 59 False True 4 #0.45975
+threshold PCut1 BCC I J48 0.4343524338744803 True 56 False True False False #0.45975
+threshold 0.369955229772683 CCq 0.5107267543573745 PART 24 True False #0.4605
+threshold 0.5291393072911036 BRq 0.48286134672925834 NaiveBayes None #0.46175
+threshold PCutL RT JRip 2.0139396311779723 True True 4 #0.4655
+threshold PCut1 BCC Ibf JRip 3.7825165832105494 False True 2 #0.4675
+threshold PCut1 CC J48 0.5976204902345745 False 40 False False False False #0.46799999999999997
+threshold PCut1 ML-BPNN 819 9 0.027793565379283472 0.5338146011425773 #0.47675
+threshold PCutL RAkELd 2 0 5 PART 55 False False #0.47825
+threshold PCutL PS 5 5 JRip 2.3025810493602523 True False 1 #0.48175
+threshold 0.4871461333169499 CC NaiveBayes uke #0.48324999999999996
+threshold 0.08259621716915044 PCC DT acc False GreedyStepwise 3 #0.48325
+threshold PCut1 PS 4 2 RandomForest 144 13 13 #0.48725
+threshold PCutL PSt 2 2 TAN #0.48875
+threshold PCutL PSt 2 2 TAN #0.48875
+threshold PCut1 PCC SeqMinOptimization 0.5515923093680187 0 True RBFKernel 0.8318408873441341 #0.49024999999999996
+threshold PCutL RT MultiLayerPerc 0.8701249113267097 0.8710575728121477 o False True True #0.49075
+threshold PCut1 BCC C NaiveBayes uke #0.49275
+threshold PCutL PCC LogisticModelTrees 52 False True False False False False #0.49775
+threshold 0.08259621716915044 CC SeqMinOptimization 1.3625032663392536 0 True RBFKernel 0.8318408873441341 #0.498
+threshold 0.12138976809008617 RAkEL 5 2 1 3 LogisticModelTrees 57 False False True False True False #0.49849999999999994
+threshold PCutL CCq 0.7856881624824286 SeqMinOptimization 0.5515923093680187 0 True RBFKernel 0.8318408873441341 #0.50025
+threshold 0.1740854884787706 PSt 4 2 DT rmse False BestFirst 4 #0.5005
+threshold 0.06456474109362387 FW NaiveBayes uke #0.50075
+threshold PCutL CCq 0.7536477492502018 SeqMinOptimization 0.5510780218560569 0 False RBFKernel 0.49296878135524214 #0.50075
+threshold PCut1 BRq 0.6991972729562014 RandomForest 20 25 11 #0.501
+threshold PCut1 CC JRip 3.616677507131605 False False 4 #0.50125
+threshold PCut1 CC JRip 3.616677507131605 False False 4 #0.50125
+threshold 0.7646050167829399 LP PART 17 True True 3 #0.50125
+threshold PCutL PCC PART 24 True False #0.506
+threshold PCutL CC SeqMinOptimization 0.5515923093680187 0 True RBFKernel 0.8318408873441341 #0.50725
+threshold PCutL RAkELd 3 0 4 DT acc False BestFirst 1 #0.50725
+threshold PCutL CC SeqMinOptimization 0.5515923093680187 0 True RBFKernel 0.8318408873441341 #0.50725
+threshold PCut1 RAkEL 11 3 4 2 KStar 21 False n #0.5097499999999999
+threshold PCut1 RAkELd 1 0 1 DT mae True GreedyStepwise 4 #0.5115000000000001
+threshold PCut1 ML-BPNN 861 10 0.08492966197787367 0.4731839481787799 #0.5125000000000001
+threshold PCut1 RAkELd 3 0 4 DT acc False BestFirst 1 #0.51275
+threshold PCutL BCC None KStar 21 True m #0.51325
+threshold 0.08259621716915044 BCC None KStar 42 True m #0.51325
+threshold 0.5899504709183345 BCC None KStar 42 True m #0.51325
+threshold PCutL PS 4 1 RandomForest 144 13 13 #0.5135
+threshold 0.0344382165681304 PSt 1 2 JRip 2.3025810493602523 True False 1 #0.5145
+threshold PCut1 CC MultiLayerPerc 0.30394518443271107 0.10368488969370471 i False True False #0.515
+threshold 0.369955229772683 CCq 0.5107267543573745 LogisticRegression 9.17675724742749 #0.51675
+threshold PCutL RT RandomForest 2 19 8 #0.521
+threshold PCutL RT RandomForest 2 19 8 #0.521
+threshold PCutL RT RandomForest 2 19 8 #0.521
+threshold 0.5892629323240386 RAkEL 6 3 2 3 KNN 33 False F #0.525
+threshold PCutL FW TAN #0.52575
+threshold PCutL BRq 0.6991972729562014 RandomForest 20 25 11 #0.5275000000000001
+threshold PCutL PS 5 1 SeqMinOptimization 1.2613435231929313 0 False PolyKernel 0.8735315931557404 False #0.52825
+threshold PCut1 RAkEL 11 3 2 4 KStar 42 False n #0.529
+threshold 0.19881572963236527 FW PART 34 True False #0.5315000000000001
+threshold 0.15685241631276747 PSt 2 1 TAN #0.532
+threshold PCutL BCC None KStar 42 True m #0.5335
+threshold 0.08259621716915044 CC SeqMinOptimization 0.5515923093680187 0 True RBFKernel 0.8318408873441341 #0.5339999999999999
+threshold PCutL PCC DT acc False GreedyStepwise 3 #0.537
+threshold PCutL BR KStar 26 False m #0.5375
+threshold PCut1 LP LogisticModelTrees 19 False True True False False False #0.5377500000000001
+threshold PCut1 LP LogisticModelTrees 19 False True True False False False #0.5377500000000001
+threshold 0.9469003374085202 RAkEL 6 3 4 3 KNN 33 False F #0.53975
+threshold PCut1 RAkELd 1 4 2 LogisticModelTrees 7 True False False True True True 0.6052031577455591 #0.542
+threshold 0.19881572963236527 FW SeqMinOptimization 1.177346826189148 1 False Puk 0.7064409663377286 3.127285567999979 #0.5429999999999999
+threshold 0.5899504709183345 PCC LogisticModelTrees 52 False True False False False False #0.5465
+threshold PCut1 PS 4 1 RandomForest 144 13 13 #0.5469999999999999
+threshold PCut1 PS 4 1 RandomForest 144 13 13 #0.5469999999999999
+threshold PCutL BR J48 0.28298888483041795 True 2 False True True True #0.5477500000000001
+threshold PCutL CC KStar 25 False n #0.5485
+threshold 0.5042589023666176 CC KStar 26 False m #0.5485
+threshold 0.5042589023666176 CC KStar 26 False m #0.5485
+threshold PCutL CC KStar 25 False n #0.5485
+threshold PCutL CCq 0.7856881624824286 J48 True 32 False True True False #0.5495
+threshold PCutL CC JRip 3.616677507131605 False False 4 #0.55125
+threshold PCutL CC JRip 3.616677507131605 False False 4 #0.55125
+threshold PCutL PCC LogisticRegression 9.17675724742749 #0.5542499999999999
+threshold PCutL PCC LogisticRegression 9.17675724742749 #0.5542499999999999
+threshold PCut1 LP MultiLayerPerc 0.44950959904524035 0.23294970473465915 a False False False #0.55625
+threshold 0.08259621716915044 CC DT rmse False BestFirst 4 #0.5565
+threshold 0.15685241631276747 FW RandomForest 53 7 14 #0.5574999999999999
+threshold PCutL BR LogisticRegression 2.356896946097377 #0.55875
+threshold 0.646324208805801 PSt 0 1 NaiveBayes uke #0.5630000000000001
+threshold PCutL RAkELd 1 4 2 RandomForest 187 5 10 #0.5647500000000001
+threshold 0.5042589023666176 CC LogisticRegression 2.356896946097377 #0.5655
+threshold PCut1 FW RandomForest 53 7 14 #0.5700000000000001
+threshold PCut1 FW RandomForest 53 7 14 #0.5700000000000001
+threshold 0.15685241631276747 PSt 1 1 TAN #0.57125
+threshold PCut1 PSt 1 1 TAN #0.5820000000000001
+threshold PCutL LP RandomForest 71 4 12 #0.58725
+threshold PCutL LP LogisticModelTrees 45 False False True False False False #0.595
+threshold PCut1 FW JRip 3.7825165832105494 False True 2 #0.6192500000000001
+==============================================
+Evaluating the best ones...
+threshold PCutL LP LogisticModelTrees 45 False False True False False False #0.5325
+==============================================
+###TESTING
+Comand line on the test phase: [timeout, 900s, java, -Xmx2g, -cp, weka.jar:meka.jar, meka.classifiers.multilabel.LC, -threshold, PCutL, -t, Learning-60000.arff, -T, Validation-60000.arff, -verbosity, 6, , -W, weka.classifiers.trees.LMT, --, -M, 45, -do-not-check-capabilities]
+Comand line on the test phase: [timeout, 900s, java, -Xmx2g, -cp, weka.jar:meka.jar, meka.classifiers.multilabel.LC, -threshold, PCutL, -t, /media/dellvale/Dados/Doutorado/EXPERIMENTOS_V2/Experimento1/github/auto_meka/datasets/flags/evaluation/flags_fold1_train.arff, -T, /media/dellvale/Dados/Doutorado/EXPERIMENTOS_V2/Experimento1/github/auto_meka/datasets/flags/evaluation/flags_fold1_test.arff, -verbosity, 6, , -W, weka.classifiers.trees.LMT, --, -M, 45, -do-not-check-capabilities]
+==============================================
+==============================================
+Evaluating the best ones...
+threshold PCut1 FW JRip 3.7825165832105494 False True 2 #0.5702499999999999
+threshold PCutL LP LogisticModelTrees 45 False False True False False False #0.57225
+==============================================
+###TESTING
+Comand line on the test phase: [timeout, 900s, java, -Xmx2g, -cp, weka.jar:meka.jar, meka.classifiers.multilabel.LC, -threshold, PCutL, -t, Learning-120000.arff, -T, Validation-120000.arff, -verbosity, 6, , -W, weka.classifiers.trees.LMT, --, -M, 45, -do-not-check-capabilities]
+Comand line on the test phase: [timeout, 900s, java, -Xmx2g, -cp, weka.jar:meka.jar, meka.classifiers.multilabel.LC, -threshold, PCutL, -t, /media/dellvale/Dados/Doutorado/EXPERIMENTOS_V2/Experimento1/github/auto_meka/datasets/flags/evaluation/flags_fold1_train.arff, -T, /media/dellvale/Dados/Doutorado/EXPERIMENTOS_V2/Experimento1/github/auto_meka/datasets/flags/evaluation/flags_fold1_test.arff, -verbosity, 6, , -W, weka.classifiers.trees.LMT, --, -M, 45, -do-not-check-capabilities]
+==============================================
+#Generation: 0
+threshold PCut1 MCC 546 87 AUROC-macro-averaged LogisticModelTrees 28 True True False True True False #0.0
+threshold PCut1 RT SeqMinOptimization 1.3172187927428327 2 True PolyKernel 2.7390122025689254 False #0.0
+threshold 0.7395818643081831 FW PART 41 False False #0.31
+threshold 0.7865736394209958 FW LogisticRegression 8.184831517833073 #0.32225000000000004
+threshold 0.4929131871275595 RT TabuSearch #0.32475
+threshold 0.4805262378702184 RT LogisticModelTrees 44 False True False True False False #0.32525000000000004
+threshold PCut1 BRq 0.2029761351890055 J48 0.15314020967611108 True 56 False True False True #0.37275
+threshold 0.7587731037768467 PSt 5 5 DT auc False BestFirst 1 #0.40125
+threshold PCutL CC StocGradDescent 1 0.6333030766278671 True False 5.338233153694375 #0.40700000000000003
+threshold PCutL PS 4 3 KNN 54 False None #0.42200000000000004
+threshold PCutL RAkELd 2 0 5 PART 55 False False #0.45625
+threshold PCut1 CC J48 0.5976204902345745 False 40 False False False False #0.46
+threshold PCut1 BRq 0.2005142397319436 NaiveBayes uke #0.4655
+threshold PCutL BR StocGradDescent 0 0.3211618409475661 False True 5.700927601000257 #0.4675
+threshold PCutL RAkEL 5 2 5 2 DT auc False BestFirst 3 #0.47025000000000006
+threshold PCutL BCC H REPTree 0.014204321436812009 55 False 2 #0.47274999999999995
+threshold 0.7023889391807503 LP PART 34 False True 2 #0.47274999999999995
+threshold 0.27630181341967064 RAkELd 1 0 5 PART 57 False False #0.47274999999999995
+threshold PCutL MCC 1298 11 Levenshtein-distance J48 0.5171252858046473 True 57 True True True True #0.47274999999999995
+threshold PCutL RAkELd 1 3 4 J48 True 63 True False True False #0.47274999999999995
+threshold PCut1 MCC 946 45 Accuracy REPTree 0.04622812795981373 10 True 17 #0.473
+threshold PCutL ML-BPNN 620 8 0.057211283313392224 0.5684150915922886 #0.4785
+threshold PCutL FW J48 0.5193544432846885 True 53 True False True True #0.479
+threshold PCutL FW PART 64 True True 5 #0.479
+threshold PCutL BRq 0.4309921205556208 KStar 9 False m #0.48
+threshold PCutL PCC DT acc False GreedyStepwise 3 #0.48525
+threshold 0.5042589023666176 CC KStar 26 False m #0.48700000000000004
+threshold 0.5291393072911036 BRq 0.48286134672925834 NaiveBayes None #0.4892500000000001
+threshold 0.35178656178468504 PSt 1 3 LogisticModelTrees 4 False False True False True True 0.8795698034951375 #0.48974999999999996
+threshold PCut1 PCC PART 59 False True 4 #0.4905
+threshold PCut1 BRq 0.26959200115302295 J48 True 18 False True True True #0.49050000000000005
+threshold PCut1 RAkELd 1 0 2 DT mae True GreedyStepwise 4 #0.49074999999999996
+threshold PCutL PS 2 3 MultiLayerPerc 0.6580849579340619 0.5055006498222445 i True False False #0.49175
+threshold PCutL CC KStar 25 False n #0.492
+threshold PCut1 CC J48 0.37049554216589087 True 37 True False False False #0.49224999999999997
+threshold PCut1 PSt 4 2 REPTree 0.0499054081862278 55 False 20 #0.49350000000000005
+threshold PCutL RT MultiLayerPerc 0.8701249113267097 0.8710575728121477 o False True True #0.495
+threshold PCut1 CC MultiLayerPerc 0.30394518443271107 0.10368488969370471 i False True False #0.49525
+threshold 0.9672574386297146 CCq 0.405890679474867 DT auc True GreedyStepwise 3 #0.496
+threshold PCutL PS 5 1 SeqMinOptimization 1.2613435231929313 0 False PolyKernel 0.8735315931557404 False #0.496
+threshold 0.369955229772683 CCq 0.5107267543573745 PART 24 True False #0.49625
+threshold PCut1 LP MultiLayerPerc 0.44950959904524035 0.23294970473465915 a False False False #0.50025
+threshold PCut1 RAkEL 11 3 2 4 KStar 21 False n #0.50225
+threshold PCutL BR J48 0.5129646369356934 True 42 True True False True #0.50225
+threshold PCutL RT RandomForest 2 19 8 #0.5022500000000001
+threshold PCutL BRq 0.31397889508562604 MultiLayerPerc 0.6612398764574365 0.08418674868117748 i False False True #0.50325
+threshold PCut1 ML-BPNN 608 9 0.013028684875164426 0.27059132012113046 #0.50325
+threshold PCut1 ML-BPNN 331 13 0.012971552837290345 0.2554372768878863 #0.5035000000000001
+threshold PCutL BR REPTree 0.03021565085816237 16 False 11 #0.50475
+threshold PCutL RT JRip 2.0139396311779723 True True 4 #0.50475
+threshold PCutL PCC REPTree 0.07788804723928582 58 True 10 #0.50475
+threshold PCut1 ML-BPNN 819 9 0.027793565379283472 0.5338146011425773 #0.509
+threshold PCut1 ML-BPNN 48 13 0.05157894506593086 0.5683214225293776 #0.5102500000000001
+threshold 0.504598076534405 ML-BPNN 316 17 0.0237644435259068 0.3510396067090051 #0.511
+threshold PCutL RAkELd 1 4 2 LogisticModelTrees 7 True False False True True True 0.6052031577455591 #0.5145
+threshold 0.6154954084750455 ML-BPNN 755 13 0.06781104271975201 0.4968642710043068 #0.51475
+threshold PCut1 ML-BPNN 476 8 0.09640483902252153 0.6475342078950759 #0.516
+threshold 0.5948475655294724 RAkELd 1 0 2 J48 0.28298888483041795 True 2 False True True True #0.5215000000000001
+threshold PCut1 BCC L TabuSearch #0.5235
+threshold 0.4871461333169499 CC NaiveBayes uke #0.52475
+threshold 0.054548312737723204 PCC LogisticRegression 6.043417834494248 #0.52475
+threshold PCut1 ML-BPNN 307 18 0.020550741827726277 0.4879731175623675 #0.5275
+threshold PCutL RAkELd 3 0 4 DT acc False BestFirst 1 #0.52825
+threshold PCutL ML-BPNN 861 10 0.08492966197787367 0.4731839481787799 #0.53125
+threshold PCut1 BCC I J48 0.4343524338744803 True 21 True False False True #0.533
+threshold 0.06456474109362387 FW NaiveBayes uke #0.534
+threshold PCutL BCC None KStar 42 True m #0.5345
+threshold 0.9000894651727249 CCq 0.7173227716649409 NaiveBayes uke #0.5355
+threshold PCut1 PS 4 1 RandomForest 144 13 13 #0.541
+threshold 0.834499047761923 CCq 0.6855092893573586 TAN #0.542
+threshold 0.1740854884787706 PSt 4 2 J48 True 32 False True True False #0.54525
+threshold 0.19881572963236527 FW PART 22 True False #0.546
+threshold 0.08259621716915044 CC SeqMinOptimization 0.5515923093680187 0 True RBFKernel 0.8318408873441341 #0.54725
+threshold 0.9469003374085202 RAkEL 6 3 4 3 KNN 33 False F #0.54775
+threshold PCut1 RAkELd 2 2 1 PART 9 False False #0.54925
+threshold PCutL LP LogisticModelTrees 45 False False True False False False #0.5495
+threshold PCut1 LP LogisticModelTrees 19 False True True False False False #0.5495
+threshold PCutL CCq 0.7536477492502018 SeqMinOptimization 0.5510780218560569 0 False RBFKernel 0.49296878135524214 #0.5515
+threshold 0.013372028032248351 LP RandomForest 185 11 8 #0.55175
+threshold 0.12138976809008617 RAkEL 5 2 1 3 LogisticModelTrees 57 False False True False True False #0.552
+threshold PCutL RT PART 45 True False #0.55375
+threshold PCut1 CC JRip 3.616677507131605 False False 4 #0.55725
+threshold 0.3891952600224672 PCC JRip 2.6595609830430154 True True 3 #0.562
+threshold PCut1 BCC Ibf JRip 3.7825165832105494 False True 2 #0.565
+threshold 0.06677835040814073 RAkEL 14 2 2 3 RandomForest 72 14 14 #0.5660000000000001
+threshold 0.27771361115112814 PCC JRip 3.6216036459515726 False False 1 #0.56625
+threshold PCutL LP RandomForest 71 4 12 #0.5685
+threshold PCutL BR LogisticRegression 2.356896946097377 #0.569
+threshold PCutL PCC LogisticRegression 9.17675724742749 #0.57075
+threshold PCutL CCq 0.7856881624824286 DT rmse False BestFirst 4 #0.57175
+threshold 0.0344382165681304 PSt 2 2 JRip 2.3025810493602523 True False 1 #0.5775
+threshold 0.9803588416184148 PCC SeqMinOptimization 1.177346826189148 1 False Puk 0.7064409663377286 3.127285567999979 #0.58075
+threshold PCut1 BRq 0.6991972729562014 RandomForest 20 25 11 #0.581
+threshold PCutL CC LogisticRegression 4.46160007901966 #0.586
+threshold PCut1 FW RandomForest 53 7 14 #0.589
+threshold PCutL PSt 2 2 TAN #0.5912499999999999
+threshold PCut1 PCC RandomForest 190 5 19 #0.5985
+threshold 0.15685241631276747 PSt 1 1 TAN #0.60225
+threshold 0.646324208805801 PSt 0 1 TAN #0.607
+threshold 0.5899504709183345 PCC LogisticModelTrees 52 False True False False False False #0.6234999999999999
+#Generation: 1
+threshold PCutL PCC KStar 26 False m #0.0
+threshold 0.9803588416184148 PCC DT acc False BestFirst 1 #0.31725000000000003
+threshold 0.9000894651727249 RT PART 45 True False #0.33425
+threshold 0.3891952600224672 RT MultiLayerPerc 0.8701249113267097 0.8710575728121477 o False True True #0.3495
+threshold 0.7587731037768467 PSt 5 5 DT auc False BestFirst 3 #0.42500000000000004
+threshold 0.5042589023666176 CC J48 0.5129646369356934 True 42 True True False True #0.4495
+threshold PCutL RAkELd 2 0 5 PART 55 False False #0.45625
+threshold PCutL PCC JRip 2.6595609830430154 True True 3 #0.45775
+threshold 0.646324208805801 PSt 0 1 DT rmse False BestFirst 4 #0.458
+threshold 0.4871461333169499 CCq 0.5107267543573745 PART 24 True False #0.46499999999999997
+threshold PCutL PCC SeqMinOptimization 0.5510780218560569 0 False RBFKernel 0.01569950656430562 #0.46549999999999997
+threshold 0.5291393072911036 BRq 0.48286134672925834 StocGradDescent 1 0.8127432882785146 True False 2.1352424774579597 #0.46825000000000006
+threshold 0.9672574386297146 CCq 0.405890679474867 NaiveBayes None #0.471
+threshold PCut1 BR REPTree 0.03021565085816237 16 False 11 #0.47625000000000006
+threshold PCut1 BRq 0.6991972729562014 PART 33 True False #0.48375
+threshold 0.06456474109362387 ML-BPNN 331 13 0.012971552837290345 0.2554372768878863 #0.4845
+threshold PCutL RAkEL 5 2 5 2 DT auc False BestFirst 1 #0.485
+threshold PCutL PCC DT acc False GreedyStepwise 3 #0.48525
+threshold PCut1 ML-BPNN 861 10 0.08492966197787367 0.4731839481787799 #0.48849999999999993
+threshold 0.5899504709183345 ML-BPNN 861 10 0.08492966197787367 0.4731839481787799 #0.48849999999999993
+threshold PCut1 LP LogisticModelTrees 57 False True True False False False #0.48924999999999996
+threshold PCutL LP LogisticModelTrees 19 False True True False False False #0.48924999999999996
+threshold PCut1 LP LogisticModelTrees 52 False True False False False False #0.48924999999999996
+threshold PCutL PS 2 3 MultiLayerPerc 0.6580849579340619 0.5055006498222445 i True False False #0.49175
+threshold PCut1 ML-BPNN 684 12 0.05202662465396827 0.501792090026066 #0.4925
+threshold 0.0344382165681304 PSt 2 2 LogisticRegression 4.46160007901966 #0.49550000000000005
+threshold PCutL PS 5 1 SeqMinOptimization 1.2613435231929313 0 False PolyKernel 0.8735315931557404 False #0.496
+threshold PCutL ML-BPNN 48 13 0.05157894506593086 0.5683214225293776 #0.49975
+threshold PCut1 LP MultiLayerPerc 0.44950959904524035 0.23294970473465915 a False False False #0.50025
+threshold PCut1 LP MultiLayerPerc 0.44950959904524035 0.23294970473465915 a False False False #0.50025
+threshold 0.06677835040814073 ML-BPNN 608 9 0.013028684875164426 0.6367363924571499 #0.502
+threshold PCutL RT JRip 2.0139396311779723 True True 4 #0.50475
+threshold PCutL BR REPTree 0.03021565085816237 16 False 11 #0.50475
+threshold 0.5291393072911036 BRq 0.48286134672925834 DT auc True GreedyStepwise 3 #0.50625
+threshold 0.9705680509594169 CCq 0.5107267543573745 RandomForest 20 25 11 #0.508
+threshold PCut1 CCq 0.7536477492502018 SeqMinOptimization 0.5510780218560569 0 False RBFKernel 0.49296878135524214 #0.50875
+threshold PCutL BRq 0.6991972729562014 RandomForest 20 25 11 #0.51075
+threshold 0.5042589023666176 CC KStar 2 True m #0.5142500000000001
+threshold PCutL RAkELd 1 4 2 LogisticModelTrees 7 True False False True True True 0.6052031577455591 #0.5145
+threshold PCutL RAkELd 1 4 2 LogisticModelTrees 7 True False False True True True 0.6052031577455591 #0.5145
+threshold PCut1 ML-BPNN 476 8 0.09640483902252153 0.6475342078950759 #0.516
+threshold PCutL CCq 0.7173227716649409 NaiveBayes uke #0.518
+threshold 0.12138976809008617 RAkEL 5 2 1 3 NaiveBayes uke #0.52
+threshold PCut1 BCC L TabuSearch #0.5235
+threshold 0.19881572963236527 RAkELd 2 2 1 PART 9 False False #0.52525
+threshold 0.12138976809008617 RAkEL 5 2 1 3 LogisticModelTrees 19 False False True False True False #0.526
+threshold PCut1 FW PART 22 True False #0.527
+threshold PCut1 ML-BPNN 307 18 0.020550741827726277 0.4879731175623675 #0.5275
+threshold 0.27771361115112814 PCC JRip 4.4646810621528505 True True 2 #0.5305
+threshold PCutL ML-BPNN 861 10 0.08492966197787367 0.4731839481787799 #0.53125
+threshold PCutL ML-BPNN 861 10 0.08492966197787367 0.4731839481787799 #0.53125
+threshold PCut1 RAkELd 1 4 2 LogisticModelTrees 7 True False False True True True 0.6052031577455591 #0.53225
+threshold PCut1 BCC I J48 0.4343524338744803 True 21 True False False True #0.533
+threshold 0.06456474109362387 FW NaiveBayes uke #0.534
+threshold PCutL FW PART 22 True False #0.53475
+threshold PCut1 CCq 0.6855092893573586 TAN #0.53825
+threshold 0.9000894651727249 CCq 0.7721695875010983 NaiveBayes uke #0.5425
+threshold PCutL CC LogisticRegression 0.1742916318648813 #0.5437500000000001
+threshold 0.19881572963236527 FW PART 22 True False #0.546
+threshold 0.834499047761923 CC MultiLayerPerc 0.30394518443271107 0.10368488969370471 i False True False #0.5467500000000001
+threshold PCut1 LP LogisticModelTrees 19 False True True False False False #0.5495
+threshold PCut1 LP LogisticModelTrees 19 False True True False False False #0.5495
+threshold PCut1 RAkELd 2 1 5 DT acc True BestFirst 2 #0.55025
+threshold 0.369955229772683 CC NaiveBayes uke #0.5507500000000001
+threshold PCutL CCq 0.7536477492502018 SeqMinOptimization 0.5510780218560569 0 False RBFKernel 0.49296878135524214 #0.5515
+threshold PCutL BR KStar 26 False m #0.5515
+threshold 0.013372028032248351 LP RandomForest 185 11 8 #0.55175
+threshold 0.12138976809008617 RAkEL 5 2 1 3 LogisticModelTrees 57 False False True False True False #0.552
+threshold 0.07680593958513426 RT TabuSearch #0.55225
+threshold PCutL RT PART 45 True False #0.55375
+threshold PCutL RT PART 45 True False #0.55375
+threshold PCut1 CC JRip 3.616677507131605 False False 4 #0.55725
+threshold PCut1 CC JRip 3.616677507131605 False False 4 #0.55725
+threshold 0.3891952600224672 PCC JRip 2.6595609830430154 True True 3 #0.562
+threshold PCutL CC JRip 2.3025810493602523 True False 1 #0.56275
+threshold 0.06677835040814073 RAkEL 14 2 2 3 RandomForest 72 14 14 #0.5660000000000001
+threshold 0.06677835040814073 RAkEL 14 2 2 3 RandomForest 72 14 14 #0.5660000000000001
+threshold PCutL RAkELd 3 0 4 SeqMinOptimization 1.177346826189148 1 False Puk 0.7064409663377286 3.127285567999979 #0.56975
+threshold PCutL PCC LogisticRegression 9.17675724742749 #0.57075
+threshold PCutL PCC LogisticRegression 9.17675724742749 #0.57075
+threshold PCutL PCC LogisticRegression 9.17675724742749 #0.57075
+threshold PCut1 RAkEL 14 2 2 3 DT mae False GreedyStepwise 3 #0.5715
+threshold PCutL CCq 0.7856881624824286 DT rmse False BestFirst 4 #0.57175
+threshold PCutL CCq 0.7856881624824286 DT rmse False BestFirst 4 #0.57175
+threshold PCutL CCq 0.7856881624824286 DT rmse False BestFirst 4 #0.57175
+threshold PCutL CCq 0.7856881624824286 DT rmse False BestFirst 4 #0.57175
+threshold 0.42084574881524084 PCC RandomForest 190 5 19 #0.57325
+threshold 0.4871461333169499 CC LogisticModelTrees 57 False False True False True False #0.57475
+threshold PCut1 RAkELd 2 2 1 TAN #0.577
+threshold 0.5899504709183345 PCC LogisticModelTrees 19 False True True False False False #0.57925
+threshold 0.5042589023666176 CC LogisticRegression 9.17675724742749 #0.5840000000000001
+threshold PCut1 FW NaiveBayes uke #0.587
+threshold PCutL PSt 2 2 TAN #0.5912499999999999
+threshold PCutL CC LogisticRegression 7.362945931482297 #0.59275
+threshold PCutL FW RandomForest 53 7 14 #0.608
+threshold PCutL PSt 2 2 PART 9 False False #0.613
+threshold PCutL CC JRip 2.714492516846191 False False 1 #0.6165
+threshold PCut1 PCC NaiveBayes usd #0.61975
+threshold 0.5899504709183345 PCC LogisticModelTrees 52 False True False False False False #0.6234999999999999
+threshold PCutL PCC LogisticModelTrees 52 False True False False False False #0.6507499999999999
+==============================================
+Evaluating the best ones...
+threshold 0.5899504709183345 PCC LogisticModelTrees 52 False True False False False False #0.61175
+==============================================
+###TESTING
+Comand line on the test phase: [timeout, 900s, java, -Xmx2g, -cp, weka.jar:meka.jar, meka.classifiers.multilabel.PCC, -threshold, 0.5899504709183345, -t, Learning-60000.arff, -T, Validation-60000.arff, -verbosity, 6, , -W, weka.classifiers.trees.LMT, --, -M, 52, -R, -C, -do-not-check-capabilities]
+Comand line on the test phase: [timeout, 900s, java, -Xmx2g, -cp, weka.jar:meka.jar, meka.classifiers.multilabel.PCC, -threshold, 0.5899504709183345, -t, /media/dellvale/Dados/Doutorado/EXPERIMENTOS_V2/Experimento1/github/auto_meka/datasets/flags/evaluation/flags_fold2_train.arff, -T, /media/dellvale/Dados/Doutorado/EXPERIMENTOS_V2/Experimento1/github/auto_meka/datasets/flags/evaluation/flags_fold2_test.arff, -verbosity, 6, , -W, weka.classifiers.trees.LMT, --, -M, 52, -R, -C, -do-not-check-capabilities]
+==============================================
+==============================================
+Evaluating the best ones...
+threshold PCutL PCC LogisticModelTrees 52 False True False False False False #0.59625
+threshold 0.5899504709183345 PCC LogisticModelTrees 52 False True False False False False #0.622
+==============================================
+###TESTING
+Comand line on the test phase: [timeout, 900s, java, -Xmx2g, -cp, weka.jar:meka.jar, meka.classifiers.multilabel.PCC, -threshold, 0.5899504709183345, -t, Learning-120000.arff, -T, Validation-120000.arff, -verbosity, 6, , -W, weka.classifiers.trees.LMT, --, -M, 52, -R, -C, -do-not-check-capabilities]
+Comand line on the test phase: [timeout, 900s, java, -Xmx2g, -cp, weka.jar:meka.jar, meka.classifiers.multilabel.PCC, -threshold, 0.5899504709183345, -t, /media/dellvale/Dados/Doutorado/EXPERIMENTOS_V2/Experimento1/github/auto_meka/datasets/flags/evaluation/flags_fold2_train.arff, -T, /media/dellvale/Dados/Doutorado/EXPERIMENTOS_V2/Experimento1/github/auto_meka/datasets/flags/evaluation/flags_fold2_test.arff, -verbosity, 6, , -W, weka.classifiers.trees.LMT, --, -M, 52, -R, -C, -do-not-check-capabilities]
+==============================================
